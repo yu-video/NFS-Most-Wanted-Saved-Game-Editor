@@ -28,3 +28,15 @@ No installation required, no ads, no viruses, and lightweight file size.
 If you find this program useful and would like to support future updates, you can buy me a coffee at:
 - Ko-fi: https://ko-fi.com/yuvideo
 Thank you for your support!
+
+**Before You Start**
+Back up your save file: Always make a copy of your original profile save file (found under Documents\NFS Most Wanted\<ProfileName>\<ProfileName>) before making edits, just in case you want to restore it later.
+ 
+If Windows SmartScreen appears: Because this is an independent portable freeware executable without a paid code-signing certificate, Windows may show a "Windows protected your PC" prompt. Click "More info", then click "Run anyway" to launch the program. (If downloaded as a .zip file, you can also right-click the .exe or .zip -> Properties -> check "Unblock" if present, then click OK.)
+
+**SHA256**
+PowerShell
+Get-FileHash "NFS Most Wanted Saved Game Editor.exe" -Algorithm SHA256
+
+**SHA256**
+3739555848FB2827519B12BFF155CC31840B8D2DB89E0ED06DC5E979804A3DA3
