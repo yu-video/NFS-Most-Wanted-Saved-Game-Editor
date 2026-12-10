@@ -1,4 +1,4 @@
-# NFS-Most-Wanted-Saved-Game-Editor
+# Need for Speed Most Wanted (Black Edition) Saved Game Editor
 Portable freeware save editor for NFS Most Wanted Black Edition (2005) on Windows. Edit in-game cash and per-car bounty easily
 
 [Download Latest Version (Portable .zip)](https://github.com/yu-video/NFS-Most-Wanted-Saved-Game-Editor/releases)
